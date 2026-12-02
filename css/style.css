@@ -37,7 +37,7 @@ body, h1, h2, h3, h4, td, th, p, ul, li {
     background: #fff;
     text-align: justify;
     vertical-align: top;
-    width: 100%;
+    width: 50%;
 }
 
 #buffer {
